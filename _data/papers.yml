@@ -542,7 +542,7 @@
     - label: "pdf"
       url: "https://projecteuclid.org/journals/annals-of-applied-statistics/volume-15/issue-2/A-covariance-enhanced-approach-to-multitissue-joint-eQTL-mapping-with/10.1214/20-AOAS1432.short"
     - label: "supplement"
-      url: "/docs/MTeQTL.pdf"
+      url: "/docs/Supp_MTeQTL.pdf"
     - label: "results"
       url: "https://github.com/ajmolstad/MTeQTLResults"
   bibtex: |
