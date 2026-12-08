@@ -12,6 +12,12 @@
 #   bibtex    - full BibTeX entry as a literal block (optional)
 
 
+- key: "molstad2026sparse"
+  title: "The sparse Tucker stereotype model for multivariate ordinal response regression"
+  authors: "<strong>Molstad, A. J.</strong> and Zhang, X."
+  year: "2026+"
+  venue: "Submitted"
+
 - key: "Cadena2026npAFT"
   title: "Nonparametric accelerated failure time models with application to multiview survival analysis"
   authors: "Gelis-Cadena, K., Ekvall, K.O., and <strong>Molstad, A. J.</strong>"
