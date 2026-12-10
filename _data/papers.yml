@@ -12,6 +12,12 @@
 #   bibtex    - full BibTeX entry as a literal block (optional)
 
 
+- key: "koo2026"
+  title: "Angle-based generalized clustering"
+  authors: "Koo, H. J. and <strong>Molstad, A. J.</strong>"
+  year: "2026+"
+  venue: "Submitted"
+
 - key: "molstad2026sparse"
   title: "The sparse Tucker stereotype model for multivariate ordinal response regression"
   authors: "<strong>Molstad, A. J.</strong> and Zhang, X."
