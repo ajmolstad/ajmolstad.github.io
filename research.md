@@ -5,7 +5,7 @@ permalink: /research/
 
 *Research supported in part by NIH R01-HL152439 (2021-2022, 2024), NSF DMS-2113589/2415067 (2021-2025), and NSF DMS-2413294 (2024-2027).*
 
-❈ denotes equal contributions <br>
+❈ denotes equal contributions · <u style="text-decoration-color:#999; text-decoration-thickness:1px; text-underline-offset:3px;">underline</u> denotes a student I advised <br>
 
 {% for paper in site.data.papers %}
 <div class="paper-entry">

@@ -5,7 +5,8 @@
 #   key       - unique ID; used for the bibtex toggle div (required)
 #   title     - paper title (required)
 #   authors   - author string; use <strong>Molstad, A. J.</strong> for bold,
-#               <sup>❈</sup> for equal-contribution markers (required)
+#               <sup>❈</sup> for equal-contribution markers,
+#               <u>Name, A.</u> to underline a student you advised (required)
 #   year      - year as string, e.g. "2025" or "2025+" for forthcoming (required)
 #   venue     - journal name, or "Submitted" (required)
 #   links     - list of {label, url} pairs (optional)
@@ -14,7 +15,7 @@
 
 - key: "koo2026"
   title: "Angle-based generalized clustering"
-  authors: "Koo, H. J. and <strong>Molstad, A. J.</strong>"
+  authors: "<u>Koo, H. J.</u> and <strong>Molstad, A. J.</strong>"
   year: "2026+"
   venue: "Submitted"
 
@@ -26,7 +27,7 @@
 
 - key: "Cadena2026npAFT"
   title: "Nonparametric accelerated failure time models with application to multiview survival analysis"
-  authors: "Gelis-Cadena, K., Ekvall, K.O., and <strong>Molstad, A. J.</strong>"
+  authors: "<u>Gelis-Cadena, K.</u>, Ekvall, K.O., and <strong>Molstad, A. J.</strong>"
   year: "2026+"
   venue: "Submitted"
 
@@ -58,13 +59,13 @@
 
 - key: "chang2025simultaneous"
   title: "Simultaneous predictor and response dimension reduction for multivariate categorical response regression"
-  authors: "Chang, T.<sup>❈</sup>, Jin, Y.<sup>❈</sup>, Chi, E. C., Zhang, X., and <strong>Molstad, A. J.</strong>"
+  authors: "<u>Chang, T.</u><sup>❈</sup>, <u>Jin, Y.</u><sup>❈</sup>, Chi, E. C., Zhang, X., and <strong>Molstad, A. J.</strong>"
   year: "2025+"
   venue: "Submitted"
 
 - key: "koo2025unified"
   title: "Constrained convex clustering for interpretable spatial domain detection in spot-based spatial transcriptomics"
-  authors: "Koo, H. J. and <strong>Molstad, A. J.</strong>"
+  authors: "<u>Koo, H. J.</u> and <strong>Molstad, A. J.</strong>"
   year: "2025+"
   venue: "Submitted"
   links:
@@ -88,7 +89,7 @@
 
 - key: "fu2025direct"
   title: "A direct approach to tree-guided feature aggregation for high-dimensional regression"
-  authors: "Fu, J., <strong>Molstad, A. J.</strong>, and Zou, H."
+  authors: "<u>Fu, J.</u>, <strong>Molstad, A. J.</strong>, and Zou, H."
   year: "2025+"
   venue: "Submitted"
   links:
@@ -123,7 +124,7 @@
 
 - key: "zhang2026universal"
   title: "Universal inference for variance components"
-  authors: "Zhang, Y., Ekvall, K. O., and <strong>Molstad, A. J.</strong>"
+  authors: "<u>Zhang, Y.</u>, Ekvall, K. O., and <strong>Molstad, A. J.</strong>"
   year: "2026"
   venue: "Stat"
   links:
@@ -211,7 +212,7 @@
 
 - key: "jin2025smooth"
   title: "Smooth and shape-constrained quantile distributed lag models"
-  authors: "Jin, Y., <strong>Molstad, A. J.</strong>, Wilson, A., and Antonelli, J."
+  authors: "<u>Jin, Y.</u>, <strong>Molstad, A. J.</strong>, Wilson, A., and Antonelli, J."
   year: "2025"
   venue: "Biometrics"
   links:
@@ -233,7 +234,7 @@
 
 - key: "jin2025kernelized"
   title: "Kernelized discriminant analysis for joint modeling of multivariate categorical responses"
-  authors: "Jin, Y., Zhang, X. and <strong>Molstad, A. J.</strong>"
+  authors: "<u>Jin, Y.</u>, Zhang, X. and <strong>Molstad, A. J.</strong>"
   year: "2026"
   venue: "Journal of Computational and Graphical Statistics"
   links:
@@ -255,7 +256,7 @@
 
 - key: "zhang2025fast"
   title: "Fast and reliable confidence intervals for a variance component"
-  authors: "Zhang, Y., Ekvall, K. O., and <strong>Molstad, A. J.</strong>"
+  authors: "<u>Zhang, Y.</u>, Ekvall, K. O., and <strong>Molstad, A. J.</strong>"
   year: "2025"
   venue: "Biometrika"
   links:
@@ -370,7 +371,7 @@
 
 - key: "motwani2023binned"
   title: "Binned multinomial logistic regression for integrative cell type annotation"
-  authors: "Motwani, K., Bacher, R., and <strong>Molstad, A. J.</strong>"
+  authors: "<u>Motwani, K.</u>, Bacher, R., and <strong>Molstad, A. J.</strong>"
   year: "2023"
   venue: "Annals of Applied Statistics"
   links:
@@ -521,7 +522,7 @@
 
 - key: "suder2022scalable"
   title: "Scalable algorithms for semiparametric accelerated failure time models in high dimensions"
-  authors: "Suder, P. M. and <strong>Molstad, A. J.</strong>"
+  authors: "<u>Suder, P. M.</u> and <strong>Molstad, A. J.</strong>"
   year: "2022"
   venue: "Statistics in Medicine"
   links:

@@ -93,6 +93,7 @@ For a published paper with links and BibTeX (copy BibTeX directly from Google Sc
 **Author formatting:**
 - Bold your name: `<strong>Molstad, A. J.</strong>`
 - Equal contribution marker: `<sup>❈</sup>` after the name
+- Student you advised: underline the name with `<u>Koo, H. J.</u>`
 
 **Key rules:**
 - `key` must be unique across all entries — use `lastnameYEARword` convention
