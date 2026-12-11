@@ -321,7 +321,7 @@
 
 - key: "molstad2024direct"
   title: "Direct covariance matrix estimation with compositional data"
-  authors: "<strong>Molstad, A. J.</strong>, Ekvall, K. O., and Suder, P. M."
+  authors: "<strong>Molstad, A. J.</strong>, Ekvall, K. O., and <u>Suder, P. M.</u>"
   year: "2024"
   venue: "Electronic Journal of Statistics"
   links:
@@ -345,7 +345,7 @@
 
 - key: "molstad2023multiresolution"
   title: "Multiresolution categorical regression for interpretable cell type annotation"
-  authors: "<strong>Molstad, A. J.</strong> and Motwani, K."
+  authors: "<strong>Molstad, A. J.</strong> and <u>Motwani, K.</u>"
   year: "2023"
   venue: "Biometrics"
   links:
