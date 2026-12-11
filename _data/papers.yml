@@ -6,7 +6,7 @@
 #   title     - paper title (required)
 #   authors   - author string; use <strong>Molstad, A. J.</strong> for bold,
 #               <sup>❈</sup> for equal-contribution markers,
-#               <u>Name, A.</u> to underline a student you advised (required)
+#               <u>Name, A.</u> to underline an advisee (required)
 #   year      - year as string, e.g. "2025" or "2025+" for forthcoming (required)
 #   venue     - journal name, or "Submitted" (required)
 #   links     - list of {label, url} pairs (optional)
