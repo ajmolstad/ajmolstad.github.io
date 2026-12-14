@@ -17,7 +17,19 @@
   title: "Angle-based generalized clustering"
   authors: "<u>Koo, H. J.</u> and <strong>Molstad, A. J.</strong>"
   year: "2026+"
+  links:
+    - label: "pdf"
+      url: "http://arxiv.org/abs/2612.17750"
   venue: "Submitted"
+  bibtex: |
+    @misc{koo2026,
+      title         = {Angle-based generalized clustering},
+      author        = {Koo, Hyun Jung and Molstad, Aaron J.},
+      year          = {2026},
+      eprint        = {2612.17750},
+      archivePrefix = {arXiv},
+      primaryClass  = {stat.ME}
+    }
 
 - key: "molstad2026sparse"
   title: "The sparse Tucker stereotype model for multivariate ordinal response regression"
